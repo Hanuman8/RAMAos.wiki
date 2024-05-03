@@ -2,7 +2,8 @@ _Learn how to start building software on the fly with RAMA._
 
 # **Introduction to RAMA**
 
-RAMA is a ??? profit
+RAMA is a community goverend by cryptocurrency in its entirety. RAMAcoin has an integrated digital platform that is easy to use and handles ??? profit
+
 
 # What is RAMAos?
 
