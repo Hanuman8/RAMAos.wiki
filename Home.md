@@ -8,3 +8,5 @@ Welcome to the RAMA Wiki!
 [Community](#)
 
 [Billing and payments](#)
+
+[FAQ](#)
