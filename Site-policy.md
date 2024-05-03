@@ -1,4 +1,4 @@
-The following are important policies, guidelines, and rules related to the use of RAMA. The bottom line quite simple, "be nice", but just in case you need the serious deets, here they are:
+The following are important policies, guidelines, and rules related to the use of RAMA. The bottom line quite simple, "don't be mean", but just in case you need the serious deets, here they are:
 
 # Privacy Policy
 RAMA collects, uses, and protects user data and information. Include details about cookies, data storage, and user consent. You can view what information RAMA has collected about you at anytime by visiting your Account settings.
