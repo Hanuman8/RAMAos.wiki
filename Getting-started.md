@@ -1,6 +1,6 @@
 Learn how to start building software with RAMA.
 
-# **About RAMA**
+# **Introduction to RAMA**
 
 _Use RAMA to create complex software on the fly._
 
