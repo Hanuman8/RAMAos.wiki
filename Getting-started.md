@@ -2,7 +2,7 @@ _Learn how to start building software on the fly with RAMA._
 
 # **Introduction to RAMA**
 
-RAMA is a digital community of software development tools that is entirely governed by cryptocurrency. The main vision of RAMA is to allow every user to access to the code behind the software they are using, and modify it to their benefit, much like open source software. The core difference between RAMA and other open source is its ability to provide a digital platform that is ready for collaborative work, multidevice, from the get go.
+RAMA is a digital community of software development tools that is entirely governed by cryptocurrency. The main vision of RAMA is to allow every user to access to the code behind the software they are using, and modify it to their benefit, much like open source software. The core difference between RAMA and other open source is its ability to provide a digital platform that is ready and optimized for collaborative work and multidevice seemless handling from the get go.
 
 # What is RAMAos?
 
