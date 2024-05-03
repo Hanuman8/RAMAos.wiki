@@ -1,6 +1,6 @@
-**About RAMA**
+# **About RAMA**
 
-You can use RAMA to create complex software on the fly.
+Use RAMA to create complex software on the fly.
 
 RAMA is a cloud-based platform where you can work on your code live. That means that any changes to the code will update seemlessly between devices.
 
