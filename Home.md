@@ -7,7 +7,7 @@ Welcome to the RAMA Wiki!
 
 [Community](#)
 
-[Billing and payments](#)
+[Plans, billing and payments](#)
 
 [Site policy](#)
 
