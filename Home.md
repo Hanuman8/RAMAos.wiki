@@ -4,4 +4,4 @@ Getting started
 
 [Getting started](Getting-started)
 
-Billing and payments
+[Billing and payments]
