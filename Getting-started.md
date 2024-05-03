@@ -2,7 +2,7 @@ _Learn how to start building software on the fly with RAMAos._
 
 # **Introduction to RAMAos**
 
-RAMAos is a cloud-based platform where you can work on your code live. That means that any changes to the code will update seemlessly between devices in real time. RAMAos is the first product of the RAMA family. The main vision of RAMAos is to allow every user to access to the code behind the software they are using, and modify it to their benefit, much like open source software. The core difference between RAMAos and other open source is its ability to provide a cloud-based platform that is ready and optimized for collaborative work and seamless multidevice handling from the get go.
+RAMAos is a cloud-based platform where you can work on your code live. That means that any changes to the code will update seemlessly between devices in real time. RAMAos is the first product of the RAMA family. The main vision of RAMAos is to allow every user to access to the code behind the software they are using, and modify it to their benefit, much like open source software. The core difference between RAMAos and other open source is its ability to provide a cloud-based web platform that is ready and optimized for collaborative work and seamless multidevice handling from the get go.
 
 # What is RAMAcode?
 RAMAcode is the user-tier programming language used in RAMAos. Built from a javascript foundation, it inherently integrates and is fully compatible with existing programming languages.
