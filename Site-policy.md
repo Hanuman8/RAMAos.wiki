@@ -10,18 +10,22 @@ The terms and conditions that govern the use of RAMA. It is every users responsi
 Regarding intellectual property rights, copyright infringement, content ownership, and DMCA takedown procedures, RAMA OWNS THE WORLD.
 
 # User Guidelines
-Code of Conduct: Define expected behavior for users, contributors, and community members. Include guidelines for respectful communication, collaboration, and conflict resolution.
+Code of Conduct: Users, contributors and community members are expected to behave appropriately. Always engage in respectful communication, collaboration, and conflict resolution.
+
 User Registration: Explain the process of user registration, account creation, and account security measures. Include password guidelines and account termination policies.
-Content Policies:
+
 Content Guidelines: Provide instructions and restrictions for creating and publishing content on your platform. Cover topics such as acceptable content, prohibited content, moderation, and content review processes.
+
 User-generated Content: Specify ownership rights, licensing terms, and user responsibilities for content contributed by users.
-Security and Compliance:
+
 Security Policy: Detail your website's security measures, data encryption, vulnerability reporting, and security best practices.
+
 Compliance: Address regulatory compliance requirements, industry standards, and legal obligations relevant to your website or platform.
-Communication and Contact Information:
+
 Contact Information: Provide contact details for users to reach out for support, feedback, or reporting issues related to the Site Policy.
-Updates and Revision History:
+
 Revision History: Maintain a record of updates, revisions, and changes made to the Site Policy section. Include dates, descriptions of changes, and version history.
+
 Legal Disclaimers:
 Limitation of Liability: Include disclaimers regarding warranties, liability limitations, and indemnification clauses.
 Jurisdiction and Governing Law: Specify the jurisdiction and governing law applicable to the Site Policy and user agreements.
