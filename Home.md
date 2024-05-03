@@ -1,4 +1,4 @@
-Welcome to the RAMAos wiki!
+Welcome to the RAMA wiki!
 
 Getting started
 
