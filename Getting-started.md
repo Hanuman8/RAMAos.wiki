@@ -1,5 +1,5 @@
 Learn how to start building software with RAMA.
 
-[About RAMA](About-RAMA)
+[Introduction to RAMA](Introduction-to-RAMA)
 
 [RAMA plans](RAMA-plans)
