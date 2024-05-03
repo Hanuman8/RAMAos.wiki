@@ -1,4 +1,4 @@
-_Learn how to start building on the fly with RAMA._
+_Learn how to start building software on the fly with RAMA._
 
 # **Introduction to RAMA**
 
