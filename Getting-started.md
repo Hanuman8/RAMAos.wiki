@@ -12,4 +12,4 @@ RAMAos is a cloud-based platform where you can work on your code live. That mean
 # What is RAMAcoin?
 
 # Where do i start?
-Create your first instance of RAMAos by clicking the following link: [ramaos.com](http://ramaos.com target="_blank")
+Create your first instance of RAMAos by clicking the following link: [ramaos.com](http://ramaos.com){:target="_blank"}
