@@ -9,4 +9,6 @@ Welcome to the RAMA Wiki!
 
 [Billing and payments](#)
 
+[Site policy](#)
+
 [FAQ](#)
