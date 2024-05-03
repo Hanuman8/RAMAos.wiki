@@ -1,1 +1,0 @@
-These are the pricing plans for RAMA.
