@@ -4,4 +4,8 @@ Getting started
 
 [Getting started](Getting-started)
 
+[Documentation](#)
+
+[Community](#)
+
 [Billing and payments](#)
