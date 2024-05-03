@@ -3,12 +3,12 @@ Welcome to the RAMA Wiki!
 
 [Getting started](Getting-started)
 
-[Documentation](#)
+[Documentation](Documentation)
 
-[Community](#)
+[Community](Community)
 
-[Plans, billing and payments](#)
+[Plans, billing and payments](RAMA-plans)
 
-[Site policy](#)
+[Site policy](Site-policy)
 
-[FAQ](#)
+[FAQ](FAQ)
