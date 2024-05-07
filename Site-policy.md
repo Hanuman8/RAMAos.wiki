@@ -1,7 +1,7 @@
 The following are important policies, guidelines, and rules related to the use of RAMA. The bottom line quite simple, "don't be mean", but just in case you need the serious deets, here they are:
 
 # Privacy Policy
-RAMAos collects, uses, and protects user data and information, including about cookies, data storage, and user consent. You can view what information RAMAos has collected about you at anytime by visiting your Account settings.
+RAMAos collects, uses, and protects user data and information, including cookies, data storage, and user consent. You can view what information RAMAos has collected about you at anytime by visiting your Account settings.
 
 # Terms of Service
 The terms and conditions that govern the use of RAMAos. It is every users responsibility to adhere to the terms and not engage in prohibited activities. Account termination is a thing.
