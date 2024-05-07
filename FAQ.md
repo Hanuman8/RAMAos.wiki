@@ -13,5 +13,5 @@ While RAMAos is a very fast, powerful tool, a single bit of information may trav
 
 3: Do not use text selection. It is currently unsupported and is error-prone.
 
-# What are divs / 
-To know more about RAMAcode, visit the (Documentation)[Documentation] page.
+# How do lists work?
+To learn more about RAMAcode, visit the [Documentation](Documentation) page.
