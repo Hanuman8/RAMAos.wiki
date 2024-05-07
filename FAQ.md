@@ -12,3 +12,6 @@ While RAMAos is a very fast, powerful tool, a single bit of information may trav
 2: Refresh the page if your code and the output panel get out of sync or seem to behave erratically.
 
 3: Do not use text selection. It is currently unsupported and is error-prone.
+
+# What are divs / 
+To know more about RAMAcode, visit the (Documentation)[Documentation] page.
