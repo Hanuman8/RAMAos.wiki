@@ -10,4 +10,4 @@ RAMAcode is the user-tier programming language used in RAMAos. Built from a java
 # Where do I start?
 You do not need to sign up to start working on RAMAos. Create your first, unique instance of RAMAos by visiting the following link: [ramaos.com](http://ramaos.com){:target="_blank"}
 
-Please keep in mind that any work you do is tied to the working URL. If the working URL is not bookmarked and is lost, your RAMAos instance will be gone forever! Creating an account and logging in automatically takes care of this for you, so you never accidentally lose access to your work on RAMAos.
+Please keep in mind that any work you do is tied to the working URL. If the working URL is not bookmarked and is lost, your RAMAos instance will be gone forever! Creating an account and logging in automatically takes care of saving your URLs for you, so you never accidentally lose access to your work on RAMAos.
