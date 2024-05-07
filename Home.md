@@ -1,14 +1,14 @@
 # Welcome to the RAMAos Wiki!
 
 
-[Getting started](Getting-started)
+## [Getting started](Getting-started)
 
-[Documentation](Documentation)
+## [Documentation](Documentation)
 
-[Community](Community)
+## [Community](Community)
 
-[Plans, billing and payments](RAMA-plans)
+## [Plans, billing and payments](RAMA-plans)
 
-[Site policy](Site-policy)
+## [Site policy](Site-policy)
 
-[FAQ](FAQ)
+## [FAQ](FAQ)
