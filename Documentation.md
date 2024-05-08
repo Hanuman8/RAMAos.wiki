@@ -8,8 +8,3 @@ RAMAscript is optimized to allow coding with a minimal amount of characters and 
 
 # Functions
 Everything in RAMAos is handled by a function. A function works in the same manner as conventional functions in every other programming language. The following is a list of functions that are currently available for use:
-
-* unordered list
-bla
-bli 
-blo
