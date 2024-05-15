@@ -10,7 +10,7 @@ RAMAscript is the user-tier programming language used in RAMAos. Built from a ja
 # Where do I start?
 You do not need to sign up to start working on RAMAos. Create your first, unique instance of RAMAos by visiting the following link: [ramaos.com](http://ramaos.com){:target="_blank"}
 
-Please keep in mind that any work you do is tied to the working URL. If the working URL is not bookmarked and is lost, your RAMAos instance will be gone forever! Creating an account and logging in automatically takes care of saving your URLs for you, so you never accidentally lose access to your work on RAMAos.
+_Please keep in mind that any work you do is tied to the working URL. If the working URL is not bookmarked and is lost, your RAMAos instance will be gone forever! Creating an account and logging in automatically takes care of saving your URLs for you, so you never accidentally lose access to your work on RAMAos._
 
 # RAMAcode and Live view
 When you first visit [ramaos.com](http://ramaos.com/), you'll see the template for a sample app created with RAMAscript. This app is a simple message board, which we will be using as a tutorial to get acquainted with the basic functions of RAMAscript.
