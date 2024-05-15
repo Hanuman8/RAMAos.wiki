@@ -16,3 +16,7 @@ _Please keep in mind that any work you do is tied to the working URL. If the wor
 When you first visit [ramaos.com](http://ramaos.com/), you'll see the template for a sample app created with RAMAscript. This app is a simple message board, which we will be using as a tutorial to get acquainted with the basic functions of RAMAscript.
 
 The RAMAos dashboard shows two panels: RAMAcode (left) and Live View (right). Anything changed in RAMAcode automatically reflects on the Live View in real time, across all devices sharing the same working URL. You can tinker with the code to familiarize yourself with RAMAscript and see how changes are reflected in real time. Let's take a closer look at RAMAcode to figure out how it all works.
+
+If you are familiar with web development, you'll immediately recognize the first line in RAMAcode as a comment. Just like in many other languages, RAMAscript will treat any line starting with // as a comment that does not affect the code and is merely an indicator for the developer.
+
+Following the first comment is a declaration. In RAMAscript, declarations are chunks of code where you declare variables
