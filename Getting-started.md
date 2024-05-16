@@ -19,7 +19,7 @@ When you first visit [ramaos.com](http://ramaos.com/), you'll see the template f
 
 The **RAMA**os dashboard shows two panels: **RAMA**code (left) and Live View (right). Anything changed in **RAMA**code reflects on the Live View in real time, across all devices sharing the same working URL. To test this, find the value for **background** in the fourth line of **RAMA**code and change it from **#FFC94A** to **#808080**. The Live View background color should immediately change to gray without the need to refresh your browser.
 
-Now, copy your working URL and paste it on another device's browser. Notice how the background is also gray on every new device where you open the working URL. Feel free to tinker with other values in **RAMA**code. You'll be able to see your changes happening in real time across devices!
+Now, copy your working URL and paste it on another device's browser. Notice how the background is also gray on every new device where you open the working URL. Feel free to tinker with other values in **RAMA**code on any of the devices where you copied your working URL. You'll be able to see your changes happening in real time across all of them!
 
 _Note that **RAMA**os interprets every key stroke as you type. The flashing red color you see while you are typing means that the line of code is not valid. It will remain red until you finish typing a valid line of code and **RAMA**os can interpret it correctly._
 
