@@ -15,11 +15,11 @@ _Please keep in mind that any work you do is tied to the working URL. If the wor
 # RAMAcode and Live view
 When you first visit [ramaos.com](http://ramaos.com/), you'll see the template for a sample app created with **RAMA**script. This sample app is a message board, which we will be using as a tutorial to introduce the basic functions of **RAMA**script.
 
-The **RAMA**os dashboard shows two panels: **RAMA**code (left) and Live View (right). Anything changed in **RAMA**code reflects on the Live View in real time, across all devices sharing the same working URL. To test this, find the value for **background** in the fourth line of **RAMA**code and change it from **#FFC94A** to **#808080**. The Live View background color should immediately change to gray without the need to refresh your browser.
+The **RAMA**os dashboard shows two panels: **RAMA**code (left) and Live View (right). Anything changed in **RAMA**code reflects on the Live View in real time, across all devices sharing the same working URL. To test this, find the value for **background** in the fourth line of **RAMA**code and change it from **#FFC94A** to **#808080**. The Live View background color should immediately change to gray without the need to refresh your browser. Now, copy your working URL and paste it on another device's browser. You'll be able to see your changes happening in real time across devices!
 
 Note that **RAMA**os interprets every key stroke as you type. The flashing red color you see while you are typing means that the line of code is not valid. It will remain red until you finish typing a valid line of code and **RAMA**os can interpret it correctly.
 
-Feel free to tinker with other values in **RAMA**code and see how any changes you make to the code instantly reflect on the Live View. If you copy your working URL and paste it on another device's browser, you'll be able to see your changes happening in real time across devices!
+Feel free to tinker with other values in **RAMA**code and see how any changes you make to the code instantly reflect on the Live View across devices. 
 
 # **RAMA**script
 
