@@ -29,4 +29,4 @@ Let's take a closer look at **RAMA**code, line by line, so you can get acquainte
 
 If you are familiar with web development, you'll immediately recognize the first line in **RAMA**code as a comment. Just like in many other programming languages, **RAMA**script will treat any line of code starting with **//** as a comment that does not affect the functionality of the code. Comments are a place for developers to insert information about how specific parts of the code work.
 
-Following the first comment is a declaration. In **RAMA**script, declarations are chunks of code where you define the variables you'll be using. Notice the second line is indented. RAMA**script** uses indentation for grouping statements.
+Following the first comment is a declaration. In **RAMA**script, declarations are chunks of code where you define the variables you'll be using to store data. Notice the second line is indented. RAMA**script** uses indentation for grouping statements.
