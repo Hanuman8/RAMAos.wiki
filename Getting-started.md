@@ -10,6 +10,8 @@ _Learn how to start building software on the fly with **RAMA**os._
 # Where do I start?
 You do not need to sign up to start working on **RAMA**os. Create your first, unique instance of **RAMA**os by visiting the following link: [ramaos.com](http://ramaos.com){:target="_blank"}
 
+If you look at the URL on your browser, you'll notice that query parameters were automatically appended after the root URL (ramaos.com). This new URL is your working URL, which is used to share and sync your **RAMA**os instance across devices.
+
 _Please keep in mind that any work you do is tied to the working URL. If the working URL is not bookmarked and is lost, your **RAMA**os instance will be gone forever! Creating an account and logging in automatically takes care of saving your URLs for you, so you never accidentally lose access to your work on **RAMA**os._
 
 # RAMAcode and Live view
