@@ -1,4 +1,4 @@
-_Learn how to start building software on the fly with RAMAos._
+_Learn how to start building software on the fly with **RAMA**os._
 
 # **Introduction to RAMAos**
 
@@ -15,7 +15,9 @@ _Please keep in mind that any work you do is tied to the working URL. If the wor
 # RAMAcode and Live view
 When you first visit [ramaos.com](http://ramaos.com/), you'll see the template for a sample app created with RAMAscript. This sample app is a message board, which we will be using as a tutorial to get acquainted with the basic functions of RAMAscript.
 
-The RAMAos dashboard shows two panels: RAMAcode (left) and Live View (right). Anything changed in RAMAcode reflects on the Live View in real time, across all devices sharing the same working URL. To test this, find the value for **background** in the fourth line of RAMAcode and change it from **#FFC94A** to **#808080**. The Live View background color should immediately change to gray without the need to refresh your browser. Note that RAMAos interprets every key stroke as you type. The flashing red color you see while you are typing means that the line of code is not valid until you finish typing it and RAMAos can interpret it correctly. Feel free to tinker with other values in RAMAcode and see how any changes you make to the code instantly reflect on the Live View.
+The **RAMA**os dashboard shows two panels: RAMAcode (left) and Live View (right). Anything changed in RAMAcode reflects on the Live View in real time, across all devices sharing the same working URL. To test this, find the value for **background** in the fourth line of RAMAcode and change it from **#FFC94A** to **#808080**. The Live View background color should immediately change to gray without the need to refresh your browser. Note that RAMAos interprets every key stroke as you type. The flashing red color you see while you are typing means that the line of code is not valid until you finish typing it and **RAMA**os can interpret it correctly. Feel free to tinker with other values in RAMAcode and see how any changes you make to the code instantly reflect on the Live View.
+
+# **RAMA**script
 
 Let's take a closer look at RAMAcode, line by line, so you can get acquainted with the basics of RAMAscript.
 
