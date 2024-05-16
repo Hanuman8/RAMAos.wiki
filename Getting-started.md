@@ -19,7 +19,7 @@ The **RAMA**os dashboard shows two panels: **RAMA**code (left) and Live View (ri
 
 Note that **RAMA**os interprets every key stroke as you type. The flashing red color you see while you are typing means that the line of code is not valid until you finish typing it and **RAMA**os can interpret it correctly.
 
-Feel free to tinker with other values in **RAMA**code and see how any changes you make to the code instantly reflect on the Live View.
+Feel free to tinker with other values in **RAMA**code and see how any changes you make to the code instantly reflect on the Live View. If you copy your working URL and paste it on another device's browser, you'll be able to see your changes happening in real time across devices!
 
 # **RAMA**script
 
