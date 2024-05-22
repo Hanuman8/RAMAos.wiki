@@ -35,5 +35,6 @@ The third line of code is indented. **RAMA**script uses indentation for grouping
 
 The next function we use for our Message Board app is _background_. The quoted value after the function is the hexadecimal value for the yellow color of the background in the Live View.
 
-The function column is used to arrange visual elements on the screen, which we will call boxes. It creates a column for each box. If only one box exists, it fills the screen. As you add boxes, the column function takes care of arranging them dynamically, allowing for the layout to change in accordance to the screen size and orientation.
+The function _column_ is used to arrange visual elements on the screen, which we will call boxes. It creates a column for each box. If only one box exists, it fills the screen. As you add boxes, the column function takes care of arranging them dynamically, allowing for the layout to change in accordance to the screen size and orientation.
 
+Next on **RAMA**code is the _div_ function. The _div_ function inserts a visual element, or box, into the screen.
