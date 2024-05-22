@@ -41,4 +41,5 @@ Next on **RAMA**code is the _div_ function. The _div_ function inserts a visual 
 
 The next function on **RAMA**code is _input_, followed by the label _Text_. It inserts a box for data entry. Since it is a visual element, the following functions also automatically relate to it without the need for indentation.
 
-Now that we've studied functions to create visual elements, it's time for more complexity. The following function, _key_, defines what happens when you press the targeted key, in this case, "Enter".
+Now that we've studied functions to create visual elements, it's time for more complexity. The following function, _key_, defines what happens when you press the targeted key, in this case, "Enter". _Please note that the Enter key and the Return key are two separate keys on most full-sized keyboards._
+
