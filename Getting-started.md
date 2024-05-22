@@ -31,4 +31,4 @@ If you are familiar with web development, you'll immediately recognize the first
 
 Following the first comment is our first function, _class_. We use this function to create an object that can store information and attributes, which we will define later. Pay close attention to the syntax. Functions in **RAMA**script are typed in lowercase. After every function, you can add a label that will allow you to identify the instance of the function you are creating. In this case, we are calling the class a Message. Notice that labels start with an uppercase.
 
-Notice how the third line of code is indented. **RAMA**script uses indentation for grouping statements. This means that the line _string Content_ applies only to the class Message, which we defined in the previous line of code.
+Notice how the third line of code is indented. **RAMA**script uses indentation for grouping statements. This means that the line _string Content_ applies only to the class Message, which we defined in the previous line.
