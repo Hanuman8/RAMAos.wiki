@@ -29,8 +29,8 @@ Let's take a closer look at **RAMA**code, line by line, so you can get acquainte
 
 If you are familiar with web development, you'll immediately recognize the first line in **RAMA**code as a comment. Just like in many other programming languages, **RAMA**script will treat any line of code starting with **//** as a comment that does not affect the functionality of the code. Comments are a place for developers to insert information, usually about how specific parts of the code work.
 
-Following the first comment is our first function, _class_. We use this function to create an object that can store information and attributes, which we will define later. Pay close attention to the syntax. Functions in RAMAscript are typed in lowercase. After every function, you can add a label that will allow you to identify the instance of the function you are creating. In this case, we are calling the class a Message. Notice that labels start with an uppercase.
+Following the first comment is our first function, _class_. We use this function to create an object that can store information and attributes, which we will define later. Pay close attention to the syntax. Functions in **RAMA**script are typed in lowercase. After every function, you can add a label that will allow you to identify the instance of the function you are creating. In this case, we are calling the class a Message. Notice that labels start with an uppercase.
 
-Notice how the third line of code is indented. RAMA**script** uses indentation for grouping statements. This means that 
+Notice how the third line of code is indented. **RAMA**script uses indentation for grouping statements. This means that the line _string Content_ applies only to the class Message, which we defined in the previous line of code.
 
-In **RAMA**script, declarations are chunks of code where you define the labels you'll be using to handle data and parameters. Notice the second line is indented. 
+In **RAMA**script, declarations are chunks of code where you define the labels you'll be using to handle data and parameters.
