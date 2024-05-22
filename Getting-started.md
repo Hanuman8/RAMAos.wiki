@@ -8,7 +8,7 @@ _Learn how to start building software on the fly with **RAMA**os._
 **RAMA**script is the user-tier programming language used in **RAMA**os and all **RAMA** products. Built from a javascript foundation, it inherently integrates and is fully compatible with existing programming languages. **RAMA**script allows efficient coding with the minimum amount of characters necessary (in comparison with existing programming languages), which produces software that is optimized by default. 
 
 # Where do I start?
-You do not need to sign up to start working on **RAMA**os. Create your first, unique instance of **RAMA**os by visiting the following link: [ramaos.com](http://ramaos.com){:target="_blank"}
+You do not need to sign up to start working on **RAMA**os. Create your first, unique instance of **RAMA**os by visiting the following link: [ramaos.com](http://ramaos.com)
 
 If you look at the URL on your browser, you'll notice that query parameters were automatically appended after the root URL (ramaos.com). This new URL is your working URL, which is used to share and sync your **RAMA**os instance across devices.
 
