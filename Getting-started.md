@@ -45,3 +45,4 @@ Now that we've studied functions to create visual elements, it's time for more c
 
 The next line of code has two functions, _write_ and _read_. We use the _read_ function to obtain the value currently entered in the input we labeled earlier as Text, then the _write_ function to store that information into _MyMessage.Content_ (here, the period tells **RAMA** to look up the _Content_ string inside our _MyMessage_ object and store the information there). Finally, we use the _clear_ function to delete the text inside the input once it's been properly stored.
 
+The next function, _query_, reads the data from our object of the Message class, MyMessage, and creates a 12-item list.
