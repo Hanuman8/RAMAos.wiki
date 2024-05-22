@@ -41,7 +41,7 @@ Next on **RAMA**code is the _div_ function. The _div_ function inserts a visual 
 
 The next function on **RAMA**code is _input_, followed by the label _Text_. It inserts a box for data entry. Since it is a visual element, the following functions also automatically relate to it without the need for indentation.
 
-Now that we've studied functions to create visual elements, it's time for more complexity. The following function, _key_, defines what happens when you press the targeted key, in this case, "Enter". _Please note that the Enter key and the Return key are two separate keys on most full-sized keyboards._
+Now that we've studied functions to create visual elements, it's time for more complexity. The following function, _key_, defines what happens when you press the targeted key, in this case, "Enter". Since the function _key_ is not a visual element on screen, the following lines of code that relate to it are indented. The _new_ function in the next line creates an object of the Message class we defined earlier, labeled MyMessage.
 
-Since the function _key_ is not a visual element on screen, the following lines of code that relate to it are indented.
+The next line of code has two functions, _write_ and _read_. We use the _read_ function to obtain the value currently entered in the input we labeled earlier as Text, then the _write_ function to store that information into _MyMessage.Content_ (here, the period tells RAMA to look up the Content string inside our MyMessage object and store the information there). Finally, we use the _clear_ function to delete the text inside the input once it's been stored.
 
