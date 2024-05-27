@@ -1,21 +1,21 @@
-_Learn how to start building software on the fly with **RAMA**os._
+_Learn how to start building software on the fly with **RAMAos**._
 
 # **Introduction to RAMAos**
 
-**RAMA**os is a cloud-based platform where you can work on your code live. That means that any changes to the code will update seemlessly between devices in real time. The aim of **RAMA**os is to allow every user to access to the code behind the software they are using, and modify it to their benefit. It provides an Integrated Development Environment that is ready and optimized for collaborative work and seamless multidevice handling from the get go.
+**RAMAos** is a cloud-based platform where you can work on your code live. That means that any changes to the code will update seemlessly between devices in real time. The aim of **RAMAos** is to allow every user to access to the code behind the software they are using, and modify it to their benefit. It provides an Integrated Development Environment that is ready and optimized for collaborative work and seamless multidevice handling from the get go.
 
 # What is RAMAscript?
-**RAMA**script is the user-tier programming language used in **RAMA**os and all **RAMA** products. Built from a javascript foundation, it inherently integrates and is fully compatible with existing programming languages. **RAMA**script allows efficient coding with the minimum amount of characters necessary (in comparison with existing programming languages), which produces software that is optimized by default. 
+**RAMAscript** is the user-tier programming language used in **RAMAos** and all **RAMA** products. Built from a javascript foundation, it inherently integrates and is fully compatible with existing programming languages. **RAMAscript** allows efficient coding with the minimum amount of characters necessary (in comparison with existing programming languages), which produces software that is optimized by default. 
 
 # Where do I start?
-You do not need to sign up to start working on **RAMA**os. Create your first, unique instance of **RAMA**os by visiting the following link: [ramaos.com](http://ramaos.com).
+You do not need to sign up to start working on **RAMAos**. Create your first, unique instance of **RAMAos** by visiting the following link: [ramaos.com](http://ramaos.com).
 
-If you look at the URL on your browser, you'll notice that query parameters were automatically appended after the root URL (ramaos.com). This new URL is your working URL, which is used to share and sync your **RAMA**os instance across devices.
+If you look at the URL on your browser, you'll notice that query parameters were automatically appended after the root URL (ramaos.com). This new URL is your working URL, which is used to share and sync your **RAMAos** instance across devices.
 
-_Please keep in mind that any work you do is tied to the working URL. If the working URL is not bookmarked and is lost, your **RAMA**os instance will be gone forever! Creating an account and logging in automatically takes care of saving your URLs for you, so you never accidentally lose access to your work on **RAMA**os._
+_Please keep in mind that any work you do is tied to the working URL. If the working URL is not bookmarked and is lost, your **RAMAos** instance will be gone forever! Creating an account and logging in automatically takes care of saving your URLs for you, so you never accidentally lose access to your work on **RAMAos**._
 
 # RAMAcode and Live view
-When you first visit [ramaos.com](http://ramaos.com/), you'll see the template for a sample app created with **RAMA**script. This sample app is a message board, which we will be using as a tutorial to introduce the basic functions of **RAMA**script.
+When you first visit [ramaos.com](http://ramaos.com/), you'll see the template for a sample app created with **RAMAscript**. This sample app is a message board, which we will be using as a tutorial to introduce the basic functions of **RAMAscript**.
 
 The **RAMA**os dashboard shows two panels: **RAMA**code (left) and Live View (right). Anything changed in **RAMA**code reflects on the Live View in real time, across all devices sharing the same working URL. To test this, find the value for **background** in the fourth line of **RAMA**code and change it from **#FFC94A** to **#808080**. The Live View background color should immediately change to gray without the need to refresh your browser.
 
