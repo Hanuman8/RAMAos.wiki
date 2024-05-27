@@ -37,9 +37,9 @@ The next function we use for our Message Board app is _background_. The quoted v
 
 The function _column_ is used to arrange visual elements, which we will call boxes, on the screen. The function creates a column for each box. If only one box exists, it fills the screen. As you add boxes, the column function takes care of arranging them dynamically, allowing for the layout to change in accordance to the screen size and orientation.
 
-Next on **RAMA**code is the _div_ function. The _div_ function inserts a visual element, or box, into the screen. Notice how, in this case, the following chunk of code, which defines the parameters for the box created, is not indented. The reason for this is simple. Boxes do not need indentation because, as visual elements, they relate to the previous line of code by default. The following functions (_text, color, fontSize, fontWeight and margin_) all affect the box we created with the function _div_.
+Next on **RAMAcode** is the _div_ function. The _div_ function inserts a visual element, or box, into the screen. Notice how, in this case, the following chunk of code, which defines the parameters for the box created, is not indented. The reason for this is simple. Boxes do not need indentation because, as visual elements, they relate to the previous line of code by default. The following functions (_text, color, fontSize, fontWeight and margin_) all affect the box we created with the function _div_.
 
-The next function on **RAMA**code is _input_, followed by the label _Text_. It inserts a box for data input. Since it's a visual element, the following functions also automatically affect it without the need for indentation.
+The next function on **RAMAcode** is _input_, followed by the label _Text_. It inserts a box for data input. Since it's a visual element, the following functions also automatically affect it without the need for indentation.
 
 Now that we've studied functions to create visual elements, it's time for more complex functions. The following function, _key_, defines what happens when you press the targeted key, in this case, "Enter". Since the function _key_ is not a visual element on screen, the following lines of code that relate to it are indented. The _new_ function in the next line creates an object of the Message class we defined earlier, labeled MyMessage.
 
