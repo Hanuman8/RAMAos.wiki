@@ -29,13 +29,13 @@ Let's take a closer look at **RAMAcode** so you can get acquainted with the basi
 
 If you are familiar with web development, you'll immediately recognize the first line in **RAMAcode** as a comment. Just like in many other programming languages, **RAMAscript** will treat any line of code starting with **//** as a comment that does not affect the functionality of the code. Comments are a place for developers to insert information, usually about how specific parts of the code work.
 
-Following the first comment is our first function, _type_. We use this function to create an object that can store information and attributes, which we will define later. Pay close attention to the syntax. Functions in **RAMA**script are typed in lowercase. After any function, you can add a label that will allow you to identify the instance of the function you are creating. In this case, we are calling the type a Message. Notice the syntax for labels; they start with an uppercase.
+Following the first comment is our first function, _type_. We use this function to create a document that can store information and attributes, which we will define later. Pay close attention to the syntax. Functions in **RAMAscript** are typed in lowercase. After any function, you can add a label that will allow you to identify the instance of the function you are creating. In this case, we are calling the type a Message. Notice the syntax for labels; they start with an uppercase.
 
 The third line of code is indented. **RAMAscript** uses indentation for grouping statements. This means that the line _string Content_ applies only to the type Message, which we defined in the previous line.
 
 The next function we use for our Message Board app is _background_. The quoted value after the function is the hexadecimal value for the yellow color of the background in the Live View.
 
-The function _column_ is used to arrange visual elements, which we will call boxes, on the screen. The function creates a column for each box. If only one box exists, it fills the screen. As you add boxes, the column function takes care of arranging them dynamically, allowing for the layout to change in accordance to the screen size and orientation.
+The function _col_ is used to arrange visual elements, which we will call boxes, on the screen. The function creates a column for each box. If only one box exists, it fills the screen. As you add boxes, the column function takes care of arranging them dynamically, allowing for the layout to change in accordance to the screen size and orientation.
 
 Next on **RAMAcode** is the _span_ function. The _span_ function inserts an inline visual element, or box, into the screen.
 
