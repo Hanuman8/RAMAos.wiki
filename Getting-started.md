@@ -5,7 +5,7 @@ _Learn how to start building software on the fly with **RAMAos**._
 **RAMAos** is a cloud-based platform where you can work on your code live. That means that any changes to the code will update seemlessly between devices in real time. The aim of **RAMAos** is to allow every user to access to the code behind the software they are using, and modify it to their benefit. It provides an Integrated Development Environment that is ready and optimized for collaborative work and seamless multidevice handling from the get go.
 
 # What is RAMAscript?
-**RAMAscript** is the user-tier programming language used in **RAMAos** and all **RAMA** products. Built from a javascript foundation, it inherently integrates and is fully compatible with existing programming languages. **RAMAscript** allows efficient coding with the minimum amount of characters necessary (in comparison with existing programming languages), which produces software that is optimized by default. 
+**RAMAscript** is the user-tier programming language used in **RAMAos** and all **RAMA** products. **RAMAscript** allows efficient coding with the minimum amount of characters necessary (in comparison with existing programming languages), which produces software that is optimized by default. 
 
 # Where do I start?
 You do not need to sign up to start working on **RAMAos**. Create your first, unique instance of **RAMAos** by visiting the following link: [ramaos.com](http://ramaos.com).
@@ -27,7 +27,7 @@ _Note that **RAMAos** parses every key stroke as you type. The red shade you see
 
 Let's take a closer look at **RAMAcode**, line by line, so you can get acquainted with the basics of **RAMAscript**. We will gloss over a few functions and their basic purpose. You can look up any function in the [Documentation](Documentation) for all the information on what it can do for you.
 
-If you are familiar with web development, you'll immediately recognize the first line in **RAMA**code as a comment. Just like in many other programming languages, **RAMAscript** will treat any line of code starting with **//** as a comment that does not affect the functionality of the code. Comments are a place for developers to insert information, usually about how specific parts of the code work.
+If you are familiar with web development, you'll immediately recognize the first line in **RAMAcode** as a comment. Just like in many other programming languages, **RAMAscript** will treat any line of code starting with **//** as a comment that does not affect the functionality of the code. Comments are a place for developers to insert information, usually about how specific parts of the code work.
 
 Following the first comment is our first function, _class_. We use this function to create an object that can store information and attributes, which we will define later. Pay close attention to the syntax. Functions in **RAMA**script are typed in lowercase. After any function, you can add a label that will allow you to identify the instance of the function you are creating. In this case, we are calling the class a Message. Notice the syntax for labels; they start with an uppercase.
 
