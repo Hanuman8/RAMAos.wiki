@@ -41,8 +41,8 @@ Next on **RAMAcode** is the _div_ function. The _div_ function inserts a visual 
 
 The next function on **RAMAcode** is _input_, followed by the label _Text_. It inserts a box for data input. Since it's a visual element, the following functions also automatically affect it without the need for indentation.
 
-Now that we've studied functions to create visual elements, it's time for more complex functions. The following function, _key_, defines what happens when you press the targeted key, in this case, "Enter". Since the function _key_ is not a visual element on screen, the following lines of code that relate to it are indented. The _new_ function in the next line creates an object of the Message class we defined earlier, labeled MyMessage.
+Now that we've studied functions to create visual elements, it's time for more complex functions. The following function, _key_, defines what happens when you press the targeted key, in this case, "Enter". Since the function _key_ is not a visual element on screen, the following lines of code that relate to it are indented. The _new_ function in the next line creates a document of the Message class we defined earlier, labeled MyMessage.
 
 The next line of code has two functions, _write_ and _read_. We use the _read_ function to obtain the value currently entered in the input we labeled earlier as Text, then the _write_ function to store that information into _MyMessage.Content_ (here, the period tells **RAMA** to look up the _Content_ string inside our _MyMessage_ object and store the information there). Finally, we use the _clear_ function to delete the text inside the input once it's been properly stored.
 
-The next function, _query_, reads the data from our object of the Message class, MyMessage, and creates a 12-item list.
+The next function, _query_, reads the data from our model of the Message class, MyMessage, and creates a 15-item list.
