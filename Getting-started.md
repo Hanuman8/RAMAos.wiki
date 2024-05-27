@@ -45,4 +45,4 @@ The following function, _key_, defines what happens when you press the targeted 
 
 The next line of code has two functions, _write_ and _read_. We use the _read_ function to obtain the value currently entered in the input we labeled earlier as Text, then the _write_ function to store that information into _MyMessage.Content_ (here, the period tells **RAMA** to look up the _Content_ string inside our _MyMessage_ object and store the information there). Finally, we use the _clear_ function to delete the text inside the input once it's been properly stored.
 
-The next function, _query_, reads the latest documents of the Message type labeled MyMessage and creates a 9-item list.
+The next function, _query_, reads the latest documents of the Message type labeled MyMessage and creates a 9-item list by repeating its nested statements 9 times.
