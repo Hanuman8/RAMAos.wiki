@@ -17,17 +17,17 @@ _Please keep in mind that any work you do is tied to the working URL. If the wor
 # RAMAcode and Live view
 When you first visit [ramaos.com](http://ramaos.com/), you'll see the template for a sample app created with **RAMAscript**. This sample app is a message board, which we will be using as a tutorial to introduce the basic functions of **RAMAscript**.
 
-The **RAMA**os dashboard shows two panels: **RAMA**code (left) and Live View (right). Anything changed in **RAMA**code reflects on the Live View in real time, across all devices sharing the same working URL. To test this, find the value for **background** in the fourth line of **RAMA**code and change it from **#FFC94A** to **#808080**. The Live View background color should immediately change to gray without the need to refresh your browser.
+The **RAMAos** dashboard shows two panels: **RAMAcode** (left) and Live View (right). Anything changed in **RAMAcode** reflects on the Live View in real time, across all devices sharing the same working URL. To test this, find the value for **background** in the fourth line of **RAMAcode** and change it from **#FFC94A** to **#808080**. The Live View background color should immediately change to gray without the need to refresh your browser.
 
-Now, copy your working URL and paste it on another device's browser. Notice how the background is also gray on every new device where you open the working URL. Feel free to tinker with other values in **RAMA**code on any of the devices where you copied your working URL. You'll be able to see your changes happening in real time across all of them!
+Now, copy your working URL and paste it on another device's browser. Notice how the background is also gray on every new device where you open the working URL. Feel free to tinker with other values in **RAMAcode** on any of the devices where you copied your working URL. You'll be able to see your changes happening in real time across all of them!
 
-_Note that **RAMA**os parses every key stroke as you type. The red shade you see on RAMAcode's background while you are typing indicates that the line of code is not valid. It will return to white once you finish typing a valid line of code and **RAMA**os can parse it correctly._
+_Note that **RAMAos** parses every key stroke as you type. The red shade you see on **RAMAcode**'s background while you are typing indicates that the line of code is not valid. It will return to white once you finish typing a valid line of code and **RAMAos** can parse it correctly._
 
-# **RAMA**script
+# **RAMAscript**
 
-Let's take a closer look at **RAMA**code, line by line, so you can get acquainted with the basics of **RAMA**script. We will gloss over a few functions and their basic purpose. You can look up any function in the [Documentation](Documentation) for all the information on what it can do for you.
+Let's take a closer look at **RAMAcode**, line by line, so you can get acquainted with the basics of **RAMAscript**. We will gloss over a few functions and their basic purpose. You can look up any function in the [Documentation](Documentation) for all the information on what it can do for you.
 
-If you are familiar with web development, you'll immediately recognize the first line in **RAMA**code as a comment. Just like in many other programming languages, **RAMA**script will treat any line of code starting with **//** as a comment that does not affect the functionality of the code. Comments are a place for developers to insert information, usually about how specific parts of the code work.
+If you are familiar with web development, you'll immediately recognize the first line in **RAMA**code as a comment. Just like in many other programming languages, **RAMAscript** will treat any line of code starting with **//** as a comment that does not affect the functionality of the code. Comments are a place for developers to insert information, usually about how specific parts of the code work.
 
 Following the first comment is our first function, _class_. We use this function to create an object that can store information and attributes, which we will define later. Pay close attention to the syntax. Functions in **RAMA**script are typed in lowercase. After any function, you can add a label that will allow you to identify the instance of the function you are creating. In this case, we are calling the class a Message. Notice the syntax for labels; they start with an uppercase.
 
