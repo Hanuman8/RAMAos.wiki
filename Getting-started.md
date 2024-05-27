@@ -35,13 +35,13 @@ The third line of code is indented. **RAMAscript** uses indentation for grouping
 
 The next function we use for our Message Board app is _background_. The quoted value after the function is the hexadecimal value for the yellow color of the background in the Live View.
 
-The function _col_ is used to arrange visual elements, which we will call boxes, on the screen. The function creates a column for each box. If only one box exists, it fills the screen. As you add boxes, the column function takes care of arranging them dynamically, allowing for the layout to change in accordance to the screen size and orientation.
+The function _col_ is used to arrange visual elements, or boxes, on the screen. The function creates a column for each box. If only one box exists, it fills the screen. As you add boxes, the column function takes care of arranging them dynamically, allowing for the layout to change in accordance to the screen size and orientation.
 
-Next on **RAMAcode** is the _span_ function. The _span_ function inserts an inline visual element, or box, into the screen.
+Next on **RAMAcode** is the _span_ function. The _span_ function inserts an inline box into the screen.
 
-The next function on **RAMAcode** is _input_, followed by the label _Text_. It inserts a box for data input. Since it's a visual element, the following functions also automatically affect it without the need for indentation.
+The next function on **RAMAcode** is _input_, followed by the label _Text_. It inserts a box for data input.
 
-The following function, _key_, defines what happens when you press the targeted key, in this case, "Enter". Since the function _key_ is not a visual element on screen, the following lines of code that relate to it are indented. The _new_ function in the next line creates a document of the Message type we defined earlier, labeled MyMessage.
+The following function, _key_, defines what happens when you press the targeted key, in this case, "Enter". The _new_ function in the next line creates a document of the Message type we defined earlier, labeled MyMessage.
 
 The next line of code has two functions, _write_ and _read_. We use the _read_ function to obtain the value currently entered in the input we labeled earlier as Text, then the _write_ function to store that information into _MyMessage.Content_ (here, the period tells **RAMA** to look up the _Content_ string inside our _MyMessage_ object and store the information there). Finally, we use the _clear_ function to delete the text inside the input once it's been properly stored.
 
