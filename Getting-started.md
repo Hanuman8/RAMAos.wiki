@@ -29,7 +29,7 @@ Let's take a closer look at **RAMAcode** so you can get acquainted with the basi
 
 If you are familiar with web development, you'll immediately recognize the first line in **RAMAcode** as a comment. Just like in many other programming languages, **RAMAscript** will treat any line of code starting with **//** as a comment that does not affect the functionality of the code. Comments are a place for developers to insert information, usually about how specific parts of the code work.
 
-Following the first comment is our first function, _type_. We use this function to create a document that can store information and attributes, which we will define later. Pay close attention to the syntax. Functions in **RAMAscript** are typed in lowercase. After any function, you can add a label that will allow you to identify the instance of the function you are creating. In this case, we are calling the type a Message. Notice the syntax for labels; they start with an uppercase.
+Following the first comment is our first function, _type_. We use this function to create a document that can store information and attributes, which we will define later. Pay close attention to the syntax. Functions in **RAMAscript** are typed in lowercase. After any function, you can add a label that will allow you to identify the model of the function you are creating. In this case, we are calling the type a Message. Notice the syntax for labels; they start with an uppercase.
 
 The third line of code is indented. **RAMAscript** uses indentation for grouping statements. This means that the line _string Content_ applies only to the type Message, which we defined in the previous line.
 
@@ -45,4 +45,4 @@ The following function, _key_, defines what happens when you press the targeted 
 
 The next line of code has two functions, _write_ and _read_. We use the _read_ function to obtain the value currently entered in the input we labeled earlier as Text, then the _write_ function to store that information into _MyMessage.Content_ (here, the period tells **RAMA** to look up the _Content_ string inside our _MyMessage_ object and store the information there). Finally, we use the _clear_ function to delete the text inside the input once it's been properly stored.
 
-The next function, _query_, reads the latest documents of the Message type labeled MyMessage and creates a 9-item list by repeating its nested statements 9 times.
+The next function, _query_, reads the latest documents of the Message type labeled MyMessage and creates a list by repeating its nested statements 9 times. On each loop, a row is inserted. On every row, we insert it's number by keeping a counter that we call _index_. This counter increments by one on each loop. After inserting the line number, we insert the contents of MyMessage.Content.
