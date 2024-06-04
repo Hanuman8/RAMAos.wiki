@@ -23,6 +23,8 @@ Now, copy your working URL and paste it on another device's browser. Notice how 
 
 _Note that **RAMAos** parses every key stroke as you type. The red shade you see on **RAMAcode**'s background while you are typing indicates that the line of code is not valid. It will return to white once you finish typing a valid line of code and **RAMAos** can parse it correctly._
 
+Below the Live View you'll find a link that works just like your working URL, except that it displays only the Live View while hiding RAMAcode. Any changes made to the app will also reflect through this link.
+
 # **RAMAscript**
 
 Let's take a closer look at **RAMAcode** so you can get acquainted with the basics of **RAMAscript**. We will gloss over a few functions and their basic purpose. You can look up any function in the [Documentation](Documentation) for all the information on what it can do for you.
